@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: NOTIFICATION-SERVICE # Note the name
+  config:
+    import: "configserver:http://localhost:8888"
